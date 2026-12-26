@@ -1,25 +1,28 @@
 # 👋 Hi, I'm Kareem
 
-### 🫧 Building AI tools that help people get things done — safely, with humans in charge.
+### 🎓 Software Engineering student · 🫧 Building practical AI tools
 
-I build practical automation for the desktop: software that lets an AI **see, understand, and act** on a real Windows PC, while the person at the keyboard always keeps the final say.
+I'm a **Software Engineering student at World Islamic Sciences University (WISE), Jordan**, focused on one goal: **building practical AI tools** that help real people get things done — safely, with humans in charge.
+
+I build automation for the desktop: software that lets an AI **see, understand, and act** on a real Windows PC, while the person at the keyboard always keeps the final say.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
 ![AI Agents](https://img.shields.io/badge/AI%20Agents-6E56CF?style=flat-square)
-![Automation](https://img.shields.io/badge/Automation-111827?style=flat-square)
 
 ---
 
-## 🛠️ What I work with
+## 🛠️ Skills
 
-| Area | Focus |
+| Area | Skills |
 | --- | --- |
-| 🤖 AI agents | Computer-use workflows, agent tooling, human-in-the-loop control |
-| 🪟 Windows | Desktop automation, native-feeling utilities, one-click installs |
-| 🐍 Python | Bridges, helpers, packaging, and glue that just works |
-| 🔁 Automation | Turning repetitive clicking and typing into reliable flows |
-| 🔐 Safety by design | Confirmations, instant pause/stop, logging, least-surprise defaults |
+| 💻 Programming | Python · Java · C# · Visual Programming |
+| 🤖 AI & automation | AI automation · computer-use agents · video/content automation |
+| 🧩 Software engineering | Software requirements · software design |
+| 🖥️ Systems | Computer networks · computer architecture |
+| 🪟 Desktop | Windows automation · human-in-the-loop control · safety by design |
 
 ## 🚀 Featured project
 
@@ -29,7 +32,9 @@ I build practical automation for the desktop: software that lets an AI **see, un
 
 > **Sky Dexter** sits on top of your screen as a small glass capsule. Enable control when you want help, grab your mouse to pause instantly, and hit the red stop to end everything. Works with Muse, or bring your own AI — Gemini, OpenAI/ChatGPT, Claude, or a local model.
 
-## 💡 How I like to build
+## 🎯 My goal
+
+> Building **practical AI tools** — not demos that only work on stage, but software people can download, run, and trust with everyday tasks.
 
 - **Humans first** — the AI assists; the person decides.
 - **Safe by default** — control off until you turn it on, sensitive actions confirmed.
@@ -42,4 +47,4 @@ Found a bug, have an idea, or want to collaborate? Open an issue on [**Sky Dexte
 
 ---
 
-*Made by Kareem · Building the bridge between people and AI, one safe click at a time.* 🫧
+*Kareem · Software Engineering student at WISE, Jordan · Building the bridge between people and AI, one safe click at a time.* 🫧
